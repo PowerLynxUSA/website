@@ -110,7 +110,6 @@ export const allProducts: Product[] = [
   },
   {
     slug: "thermal-imaging-camera",
-    hidden: true,
     image: imgThermalImagingCamera,
     name: "Thermal Imaging Camera",
     models: "ATC100 / ATC200",
@@ -366,7 +365,6 @@ export const allProducts: Product[] = [
   },
   {
     slug: "condenser-fan-motor-single-speed",
-    hidden: true,
     image: imgCondenserFanMotorSingleSpeed,
     name: "Condenser Fan Motor (Single Speed)",
     models: "ACM216 / ACM214",
@@ -388,7 +386,6 @@ export const allProducts: Product[] = [
   },
   {
     slug: "condenser-fan-motor-multi-hp",
-    hidden: true,
     image: imgCondenserFanMotorSingleSpeed,
     name: "Condenser Fan Motor (Multi-HP)",
     models: "ACM2M1",
